@@ -8,3 +8,9 @@ Prices behind [kiavaro.com](https://kiavaro.com), read from each vendor's own pu
 | [vps-prices](vps-prices/) | VPS: price per GB of RAM at intro and renewal for 15 plans from 8 providers | [kiavaro.com/data/vps-prices](https://kiavaro.com/data/vps-prices/) |
 
 Found a price that has changed? Open an issue or email ask@kiavaro.com.
+
+## Licence
+
+The data is licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and adapt it for any purpose, including commercially, as long as you credit Kiavaro (https://kiavaro.com) with a link to the dataset's page and say if you changed it.
+
+Suggested credit: *Source: Kiavaro, [Hosting renewal prices](https://kiavaro.com/data/hosting-renewal-prices/) (CC BY 4.0).*

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit Kiavaro and link to the dataset's page on kiavaro.com."
+title: "Kiavaro open price data: web hosting renewal prices and VPS price per GB of RAM"
+type: dataset
+authors:
+  - name: Kiavaro
+    website: "https://kiavaro.com"
+    email: ask@kiavaro.com
+license: CC-BY-4.0
+url: "https://kiavaro.com/data/hosting-renewal-prices/"
+repository-code: "https://github.com/Kiavaro/datasets"
+date-released: 2026-11-27
+keywords:
+  - web hosting
+  - renewal prices
+  - VPS
+  - pricing
+  - open data
